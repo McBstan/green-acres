@@ -5,7 +5,7 @@ import styles from './Cards.module.css';
 function Cards() {
   return (
     <div className={styles.cards}>
-      <h1>Check out these EPIC Lawns!</h1>
+      <h1>Outdoor Solutions Built and Designed for You!</h1>
       <div className={styles.cardsContainer}>
         <div className={styles.cardsWrapper}>
           {/* First set of cards */}
@@ -23,8 +23,24 @@ function Cards() {
               path='/signup'
             />
           </ul>
-          
+
           {/* Second set of cards */}
+          <ul className={styles.cardsItems}>
+            <CardItem
+              src='/images/img-6.png'
+              text='Add beauty, safety, and security with custom exterior lighting!'
+              label='Lighting'
+              path='/signup'
+            />
+            <CardItem
+              src='/images/img-7.png'
+              text='Smart drainage protects your yard, foundation, and investment.'
+              label='Drainage'
+              path='/signup'
+            />
+          </ul>
+          
+          {/* Third set of cards */}
           <ul className={styles.cardsItems}>
             <CardItem
               src='/images/img-2.png'
