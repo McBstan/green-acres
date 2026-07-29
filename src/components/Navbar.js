@@ -32,7 +32,7 @@ function Navbar() {
         <nav className={styles.navbar}>
             <div className={styles.navbarContainer}>
                 <Link href="/" className={styles.navbarLogo} onClick={closeMobileMenu}>
-                    GreenAcres
+                    Byrum Landscapes
                 </Link>
                 <div className={styles.menuIcon} onClick={handleClick}>
                     <FontAwesomeIcon icon={click ? faXmark : faBars} />
