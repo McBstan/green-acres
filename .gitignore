@@ -40,3 +40,4 @@ yarn-error.log*
 
 # Built Visual Studio Code Extensions
 *.vsix
+/public/images/img-5.jpeg
