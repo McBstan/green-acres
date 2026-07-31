@@ -73,7 +73,7 @@ function Footer() {
         </div>
         <div className={styles.footerLinkWrapper}>
           <div className={styles.footerLinkItems}>
-            <a href='https://instagram.com/greenacres_yardcare' target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href='https://instagram.com/byrumlandscapes/' target="_blank" rel="noopener noreferrer">Instagram</a>
             <a href='https://www.facebook.com/GreenAcresYardcare' target="_blank" rel="noopener noreferrer">Facebook</a>
           </div>
         </div>
@@ -81,9 +81,9 @@ function Footer() {
       <section className={styles.socialMedia}>
         <div className={styles.socialMediaWrap}>
           <div>
-            <Link href='/'>GreenAcres</Link>
+            <Link href='/'>Byrum Landscapes</Link>
           </div>
-          <small className={styles.websiteRights}>GreenAcres Yardcare © 2023</small>
+          <small className={styles.websiteRights}>Byrum Landscapes © 2026</small>
         </div>
       </section>
     </div>

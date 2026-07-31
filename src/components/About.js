@@ -10,12 +10,12 @@ function AboutUs() {
       <section className={styles.aboutUs}>
         <h2>Our Story</h2>
         <p>
-          Welcome to GreenAcres Yardcare, your trusted partner for all your lawn and garden maintenance needs. We have been serving the Middle TN for 7 years, and our passion for creating beautiful outdoor spaces is unmatched.
+          Welcome to Byrum Landscapes, your trusted partner for all your lawn and garden maintenance needs. We have been serving the Middle TN for 10 years, and our passion for creating beautiful outdoor spaces is unmatched.
         </p>
 
         <h2>Our Mission</h2>
         <p>
-          At GreenAcres Yardcare, our mission is to provide top-notch lawn care and landscaping services to enhance the beauty and value of your property. We are committed to delivering exceptional customer service, using eco-friendly practices, and ensuring the health and vitality of your lawn and garden.
+          At Byrum Landscapes, our mission is to provide top-notch lawn care and landscaping services to enhance the beauty and value of your property. We are committed to delivering exceptional customer service, using eco-friendly practices, and ensuring the health and vitality of your lawn and garden.
         </p>
 
         <h2>Our Team</h2>
