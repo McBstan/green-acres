@@ -4,6 +4,7 @@
   border-radius: 10px;
   margin: 20px;
   text-align: center;
+  max-width: 532px;
 }
 
 .contactSection h2 {
@@ -20,7 +21,7 @@
 
 .contactSection ul {
   list-style-type: none;
-  padding: 0;
+  padding: 0px;
   margin: 10px auto; /* Center the ul */
   text-align: left; /* Left-align the text within */
   display: inline-block; /* Make the ul center-align inside its container */
@@ -29,7 +30,7 @@
 
 .contactSection li {
   font-size: 18px;
-  line-height: 1.4;
+  line-height: 1.5;
   margin: 5px 0;
 }
 
@@ -45,6 +46,6 @@
 @media (min-width: 500px) {
   .contactSection {
       width: 60%;
-      margin: 20px auto;
+      margin: 25px auto;
   }
 }

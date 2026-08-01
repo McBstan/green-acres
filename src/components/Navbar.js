@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from "next/image";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faBars, faXmark } from '@fortawesome/free-solid-svg-icons';
 import { Button } from './Button';
@@ -31,9 +32,21 @@ function Navbar() {
     return (
         <nav className={styles.navbar}>
             <div className={styles.navbarContainer}>
-                <Link href="/" className={styles.navbarLogo} onClick={closeMobileMenu}>
-                    Byrum Landscapes
-                </Link>
+                <Link
+                  href="/"
+                  className={styles.navbarlogoImage}
+                  onClick={closeMobileMenu}
+                  aria-label="Byrum Landscapes homepage"                
+                >               
+                  <Image                
+                    src="/../images/mini-byrum-landscapes.png"
+                    alt="Byrum Landscapes"              
+                    width={300}             
+                    height={100}                
+                    priority                
+                    className={styles.logoImage}                
+                    />              
+                </Link>             
                 <div className={styles.menuIcon} onClick={handleClick}>
                     <FontAwesomeIcon icon={click ? faXmark : faBars} />
                 </div>
