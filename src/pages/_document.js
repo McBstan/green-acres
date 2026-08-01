@@ -20,7 +20,7 @@ class MyDocument extends Document {
         
         <meta property="og:title" content="Byrum Landscapes - Franklin, TN | Lawn Care and Landscaping Services" />
         <meta property="og:description" content="Byrum Landscapes in Franklin, TN offers professional lawn care, landscaping services, and christmas lights. We are your trusted partner for maintaining a beautiful and healthy yard. Contact us today for expert lawn care solutions." />
-        <meta property="og:url" content="https://www.greenacresyardcare.com/" />
+        <meta property="og:url" content="https://www.byrumlandscapes.com/" />
           {/* External CSS file */}
 
           {/* Open Graph and other meta tags can also go here */}
