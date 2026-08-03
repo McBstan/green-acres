@@ -39,7 +39,7 @@ function Navbar() {
                   aria-label="Byrum Landscapes homepage"                
                 >               
                   <Image                
-                    src="/../images/mini-byrum-landscapes.png"
+                    src="/../images/dark-byrum-logo-tran.png"
                     alt="Byrum Landscapes"              
                     width={300}             
                     height={100}                
